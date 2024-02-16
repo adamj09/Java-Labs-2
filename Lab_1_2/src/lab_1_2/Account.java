@@ -47,7 +47,7 @@ public class Account {
     }
 
     public double getMonthlyInterest(){
-        return ((annualInterestRate / 12) / 100) * balance;
+        return ((annualInterestRate / 12) / 100) * balance; // 
     }
 
     public void withdraw(double amount){
